@@ -1,3 +1,3 @@
 <p align="center"> · · ──────── · 𝄞 · ──────── · ·
 <p align="center"> my github is still a wip atm, no cool links yet :///
-<p align="center">   <img width="540" height="347" src="https://i.pinimg.com/originals/6c/86/b1/6c86b18257b594bbc7533cfafae125e6.gif">
+<p align="center">   <img width="540" height="347" src="https://static2.klipy.com/ii/4493325008d34b7bf8cd6813cd5c1619/15/9f/W8GHaQ98clNuD.gif">
